@@ -7,17 +7,17 @@ Esporta in CSV, Excel, Word, PDF e fa backup completi.
 
 ## ⬇️ Scarica
 
-**[Ultima versione → Releases](../../releases/latest)**
-
-| File | Per | Note |
+| | Download diretto (ultima versione) | Note |
 |---|---|---|
-| `Biblioteca-Desktop-Setup-<versione>.exe` | Windows 10 / 11 (64 bit) | installer, ~150 MB |
-| `Biblioteca-Android-<versione>.apk` | Android 7.0 o successivo | ~27 MB |
+| **Windows** 10 / 11 (64 bit) | **[Biblioteca-Setup.exe](https://github.com/andrewsVsCodeGIT/La-mia-Biblioteca-download/releases/latest/download/Biblioteca-Setup.exe)** | installer, ~150 MB |
+| **Android** 7.0 o successivo | **[Biblioteca.apk](https://github.com/andrewsVsCodeGIT/La-mia-Biblioteca-download/releases/latest/download/Biblioteca.apk)** | ~27 MB |
+
+Note di versione e versioni precedenti: **[Releases](../../releases)**.
 
 Questo repository contiene solo i file da scaricare: il codice sorgente non è pubblico.
 
 ## Windows
-1. Scarica ed esegui `Biblioteca-Desktop-Setup-<versione>.exe`.
+1. Scarica ed esegui `Biblioteca-Setup.exe`.
 2. L'eseguibile non è firmato digitalmente, quindi Windows può mostrare l'avviso
    **"Windows ha protetto il PC"** (SmartScreen): fai clic su **Ulteriori informazioni → Esegui comunque**.
 3. Scegli se installare **solo per te** (senza diritti di amministratore) o **per tutti gli utenti**.
@@ -28,7 +28,7 @@ Gli aggiornamenti si installano sopra la versione precedente: biblioteche e impo
 I libri si trovano in `Documenti\Biblioteca Desktop`.
 
 ## Android
-1. Scarica `Biblioteca-Android-<versione>.apk` sul telefono e aprilo (da Download, File o Drive).
+1. Scarica `Biblioteca.apk` sul telefono e aprilo (da Download, File o Drive).
 2. Android chiede di consentire l'installazione di app da **origini sconosciute** per l'app con cui
    apri il file: consentila.
 3. **Google Play Protect** può avvisare che lo sviluppatore non è noto: tocca **Installa comunque**.
@@ -41,5 +41,5 @@ backup da **Strumenti → Backup**. Lo stesso file ZIP si può importare sul PC 
 ## Verifica dei file (facoltativa)
 Ogni release riporta l'impronta **SHA-256** dei file. Su Windows puoi confrontarla con:
 ```powershell
-Get-FileHash .\Biblioteca-Desktop-Setup-<versione>.exe -Algorithm SHA256
+Get-FileHash .\Biblioteca-Setup.exe -Algorithm SHA256
 ```
