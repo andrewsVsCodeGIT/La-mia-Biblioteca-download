@@ -43,3 +43,6 @@ Ogni release riporta l'impronta **SHA-256** dei file. Su Windows puoi confrontar
 ```powershell
 Get-FileHash .\Biblioteca-Setup.exe -Algorithm SHA256
 ```
+
+## Privacy
+Informativa sulla privacy: [PRIVACY.md](PRIVACY.md).
