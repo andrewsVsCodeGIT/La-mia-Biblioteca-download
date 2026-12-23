@@ -11,6 +11,7 @@ Esporta in CSV, Excel, Word, PDF e fa backup completi.
 |---|---|---|
 | **Windows** 10 / 11 (64 bit) | **[Biblioteca-Setup.exe](https://github.com/andrewsVsCodeGIT/La-mia-Biblioteca-download/releases/latest/download/Biblioteca-Setup.exe)** | installer, ~150 MB |
 | **Android** 7.0 o successivo | **[Biblioteca.apk](https://github.com/andrewsVsCodeGIT/La-mia-Biblioteca-download/releases/latest/download/Biblioteca.apk)** | ~27 MB |
+| **Android** da Google Play | **[Installa da Google Play](https://play.google.com/store/apps/details?id=app.labiblioteca.android)** | aggiornamenti automatici |
 
 Note di versione e versioni precedenti: **[Releases](../../releases)**.
 
@@ -28,12 +29,17 @@ Gli aggiornamenti si installano sopra la versione precedente: biblioteche e impo
 I libri si trovano in `Documenti\Biblioteca Desktop`.
 
 ## Android
+Il modo più semplice è installare l'app da **[Google Play](https://play.google.com/store/apps/details?id=app.labiblioteca.android)**:
+si aggiorna da sola. In alternativa puoi installare il file APK:
+
 1. Scarica `Biblioteca.apk` sul telefono e aprilo (da Download, File o Drive).
 2. Android chiede di consentire l'installazione di app da **origini sconosciute** per l'app con cui
    apri il file: consentila.
 3. **Google Play Protect** può avvisare che lo sviluppatore non è noto: tocca **Installa comunque**.
-4. All'apertura scegli se creare una **biblioteca sul telefono** (funziona anche senza PC e senza
-   Internet) o **collegarti a Biblioteca Desktop sul PC** (con Tailscale e il QR mostrato dal PC).
+
+All'apertura scegli se creare una **biblioteca sul telefono** (funziona anche senza PC; per
+recuperare dati e copertina dall'ISBN serve Internet) o **collegarti a Biblioteca Desktop sul PC**
+(con Tailscale e il QR mostrato dal PC).
 
 ⚠️ Disinstallando l'app le biblioteche salvate sul telefono vengono cancellate: fai ogni tanto un
 backup da **Strumenti → Backup**. Lo stesso file ZIP si può importare sul PC e viceversa.
