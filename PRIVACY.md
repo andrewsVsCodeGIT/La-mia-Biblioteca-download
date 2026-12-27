@@ -1,6 +1,6 @@
 # Informativa sulla privacy — La mia Biblioteca
 
-*Ultimo aggiornamento: 20 novembre 2026* · [English version below](#privacy-policy--la-mia-biblioteca)
+*Ultimo aggiornamento: 27 dicembre 2026* · [English version below](#privacy-policy--la-mia-biblioteca)
 
 Questa informativa riguarda l'app **La mia Biblioteca** per Android (pacchetto
 `app.labiblioteca.android`) e il programma **Biblioteca Desktop** per Windows.
@@ -16,7 +16,8 @@ Le biblioteche (libri, note, citazioni, voti, prestiti con i nomi di chi ha pres
 prestito, copertine, impostazioni ed eventuale password) sono salvate nella memoria privata
 dell'app sul telefono o nella cartella `Documenti\Biblioteca Desktop` sul PC. Non vengono inviate
 allo sviluppatore né a terzi. Restano finché non elimini la biblioteca o disinstalli l'app
-(disinstallando l'app Android le biblioteche del telefono vengono cancellate).
+(disinstallando l'app Android le biblioteche del telefono vengono cancellate, tranne le copie di
+backup che hai salvato altrove).
 
 ## Ricerche di libri online
 Quando cerchi un libro (per codice a barre, ISBN, titolo o link), l'ISBN o il testo cercato vengono
@@ -40,8 +41,20 @@ dispositivi (anche tramite Tailscale, se lo usi). Lo sviluppatore non ha accesso
 collegamento.
 
 ## Backup ed esportazioni
-I file di backup ed esportazione (ZIP, Excel, Word, PDF, CSV, JSON) vengono creati solo quando li
-richiedi e li salvi o condividi dove scegli tu.
+I file di backup ed esportazione (ZIP, Excel, Word, PDF, CSV, JSON, immagini) vengono creati quando
+li richiedi e li salvi o condividi dove scegli tu.
+
+Il **backup automatico** è facoltativo e resta spento finché non lo attivi:
+- sul telefono le biblioteche possono essere incluse nel backup di Android sul tuo account Google
+  Drive, gestito da Google secondo le sue norme: lo sviluppatore non vi ha accesso;
+- sul telefono puoi anche far salvare ogni settimana una copia ZIP in una cartella che scegli tu;
+- sul PC una copia ZIP viene salvata periodicamente nella cartella che scegli (per esempio una
+  cartella sincronizzata con OneDrive).
+
+## Notifiche e widget
+Gli avvisi dei prestiti in ritardo sono facoltativi: sono notifiche programmate sul dispositivo e
+non inviano nulla in rete. Il widget della schermata Home mostra il libro che stai leggendo usando
+i dati salvati sul telefono.
 
 ## Minori
 L'app non è rivolta a bambini di età inferiore ai 13 anni e non raccoglie consapevolmente dati
@@ -55,7 +68,7 @@ Per domande scrivi tramite il [modulo di contatto](https://andrewsebastiano.alte
 
 # Privacy policy — La mia Biblioteca
 
-*Last updated: 20 November 2026*
+*Last updated: 27 December 2026*
 
 This policy covers the Android app **La mia Biblioteca** (package `app.labiblioteca.android`) and
 the Windows program **Biblioteca Desktop**.
@@ -71,7 +84,7 @@ Libraries (books, notes, quotes, ratings, loans including the names of borrowers
 settings and an optional password) are stored in the app's private storage on the phone, or in
 the `Documents\Biblioteca Desktop` folder on the PC. They are not sent to the developer or to
 third parties. They remain until you delete the library or uninstall the app (uninstalling the
-Android app deletes the libraries stored on the phone).
+Android app deletes the libraries stored on the phone, except backup copies you saved elsewhere).
 
 ## Online book lookups
 When you look up a book (by barcode, ISBN, title or link), the ISBN or the search text is sent
@@ -93,8 +106,20 @@ If you connect your phone to the library on your own PC, data travels directly b
 devices (also through Tailscale, if you use it). The developer has no access to this connection.
 
 ## Backups and exports
-Backup and export files (ZIP, Excel, Word, PDF, CSV, JSON) are created only when you ask for them,
-and are saved or shared wherever you choose.
+Backup and export files (ZIP, Excel, Word, PDF, CSV, JSON, images) are created when you ask for
+them, and are saved or shared wherever you choose.
+
+**Automatic backup** is optional and stays off until you turn it on:
+- on the phone, libraries can be included in Android's backup to your Google Drive account,
+  handled by Google under its terms: the developer has no access to it;
+- on the phone you can also have a ZIP copy saved every week to a folder you choose;
+- on the PC a ZIP copy is saved periodically to the folder you choose (for example a folder synced
+  with OneDrive).
+
+## Notifications and widget
+Reminders for overdue loans are optional: they are notifications scheduled on the device and send
+nothing over the network. The Home screen widget shows the book you are reading using the data
+stored on the phone.
 
 ## Children
 The app is not directed at children under 13 and does not knowingly collect data about them.
