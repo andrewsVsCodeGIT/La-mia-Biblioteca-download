@@ -4,7 +4,8 @@ Catalogo personale di libri per **Windows** e **Android**. Aggiungi un libro con
 l'ISBN, il titolo o un link: l'app recupera da Internet dati e copertina, poi lo organizza
 (generi, tag, serie, collezioni), mostra statistiche e tiene traccia di letture, prestiti e desideri.
 Esporta in CSV, Excel, Word, PDF e fa backup completi, anche automatici.
-In italiano, inglese, spagnolo, francese, tedesco e portoghese.
+In italiano, inglese, spagnolo, francese, tedesco e portoghese, con una guida illustrata
+integrata (icona **?** in alto o tasto F1).
 
 ## ⬇️ Scarica
 
@@ -43,7 +44,7 @@ recuperare dati e copertina dall'ISBN serve Internet) o **collegarti a Bibliotec
 (con Tailscale e il QR mostrato dal PC).
 
 ⚠️ Disinstallando l'app le biblioteche salvate sul telefono vengono cancellate: fai ogni tanto un
-backup da **Strumenti → Backup**, oppure attiva lì il **backup automatico** (Google Drive e/o una
+backup da **Impostazioni → Backup e strumenti**, oppure attiva lì il **backup automatico** (Google Drive e/o una
 cartella del telefono). Lo stesso file ZIP si può importare sul PC e viceversa.
 
 ## Verifica dei file (facoltativa)
