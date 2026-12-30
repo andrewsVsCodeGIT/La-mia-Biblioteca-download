@@ -1,6 +1,6 @@
 # Informativa sulla privacy — La mia Biblioteca
 
-*Ultimo aggiornamento: 27 dicembre 2026* · [English version below](#privacy-policy--la-mia-biblioteca)
+*Ultimo aggiornamento: 30 dicembre 2026* · [English version below](#privacy-policy--la-mia-biblioteca)
 
 Questa informativa riguarda l'app **La mia Biblioteca** per Android (pacchetto
 `app.labiblioteca.android`) e il programma **Biblioteca Desktop** per Windows.
@@ -25,6 +25,13 @@ inviati, tramite connessione cifrata HTTPS, ai servizi che forniscono i dati e l
 Google Books (Google), Open Library (Internet Archive), AbeBooks, Amazon e Altroconsumo. Come per
 qualsiasi richiesta web, questi servizi ricevono anche l'indirizzo IP del dispositivo. La ricerca
 avviene solo quando la avvii tu; i libri si possono anche inserire a mano, senza ricerche online.
+
+## Il giro del mondo in libri
+Se apri «Il giro del mondo in libri» (in Statistiche) e scegli di trovare i paesi degli autori,
+l'app invia a **Wikidata** (Wikimedia Foundation), tramite HTTPS, solo i nomi degli autori dei tuoi
+libri: nessun titolo, nota o altro dato della biblioteca. I paesi trovati restano salvati nella
+biblioteca. Come per qualsiasi richiesta web, Wikidata riceve anche l'indirizzo IP del dispositivo.
+Finché non scegli di usare questa funzione non viene inviato nulla.
 
 ## Fotocamera
 La fotocamera serve solo a leggere i codici a barre dei libri e, se lo scegli, a fotografare una
@@ -68,7 +75,7 @@ Per domande scrivi tramite il [modulo di contatto](https://andrewsebastiano.alte
 
 # Privacy policy — La mia Biblioteca
 
-*Last updated: 27 December 2026*
+*Last updated: 30 December 2026*
 
 This policy covers the Android app **La mia Biblioteca** (package `app.labiblioteca.android`) and
 the Windows program **Biblioteca Desktop**.
@@ -92,6 +99,13 @@ over an encrypted HTTPS connection to the services that provide book details and
 Books (Google), Open Library (Internet Archive), AbeBooks, Amazon and Altroconsumo. As with any
 web request, these services also receive the device's IP address. Lookups only happen when you
 start them; books can also be entered manually without any online lookup.
+
+## Around the world in books
+If you open "Around the world in books" (in Statistics) and choose to find the authors' countries,
+the app sends **Wikidata** (Wikimedia Foundation), over HTTPS, only the names of the authors of
+your books: no titles, notes or other library data. The countries found stay saved in the
+library. As with any web request, Wikidata also receives the device's IP address. Nothing is sent
+until you choose to use this feature.
 
 ## Camera
 The camera is used only to read book barcodes and, if you choose, to photograph a cover. Images

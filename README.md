@@ -3,6 +3,8 @@
 Catalogo personale di libri per **Windows** e **Android**. Aggiungi un libro con il codice a barre,
 l'ISBN, il titolo o un link: l'app recupera da Internet dati e copertina, poi lo organizza
 (generi, tag, serie, collezioni), mostra statistiche e tiene traccia di letture, prestiti e desideri.
+In libreria ti dice al volo se un libro ce l'hai già, ti aiuta a scegliere cosa leggere tra i libri
+che hai e colora su una mappa i paesi dei tuoi autori.
 Esporta in CSV, Excel, Word, PDF e fa backup completi, anche automatici.
 In italiano, inglese, spagnolo, francese, tedesco e portoghese, con una guida illustrata
 integrata (icona **?** in alto o tasto F1).
